@@ -63,7 +63,7 @@ http://localhost:5173
 ---
 
 ## Struktur Project
-
+```
 src/
 ├── components/
 │ ├── Navbar.vue
@@ -72,3 +72,4 @@ src/
 ├── views/
 │ └── Dashboard.vue
 └── App.vue
+```
